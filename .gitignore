@@ -36,8 +36,8 @@ node_modules/
 dist/
 build/
 
-# Data (excluded to keep push small)
-data/
+# Data (now included in repo)
+# data/
 
 # Keep artifacts (needed by app)
 # artifacts/ is intentionally NOT ignored
