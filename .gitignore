@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+env/
+venv/
+.conda/
+*.env
+*.env.*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs / caches
+*.log
+.cache/
+.pytest_cache/
+
+# Node (if any)
+node_modules/
+
+# Build
+dist/
+build/
+
+# Data (excluded to keep push small)
+data/
+
+# Keep artifacts (needed by app)
+# artifacts/ is intentionally NOT ignored
